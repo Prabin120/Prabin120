@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-👋 Hi, I’m Prabin Sharma<br>🔭 I’m currently working on Agentic AI project<br>👯 I’m looking to collaborate on innovative solutions<br>💬 Ask me about SDLC<br>👀Checkout https://apticode.in
+👋 Hi, I’m Prabin Sharma<br>🔭 I’m currently working on Agentic AI project<br>👯 I’m looking to collaborate on innovative solutions<br>💬 Ask me about SDLC<br>👀Checkout https://kirtiflow.com
 
 
 ## 🌐 Socials:
